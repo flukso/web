@@ -30,7 +30,8 @@ export class AppMenuItem extends Component {
         return classItems.join(" ");
     }
 
-    onClick() {
+    onClick(ev) {
+        ev.preventDefault();
         if (typeof this.props.onClick === "function") {
             this.props.onClick(this.props.app);
         }
